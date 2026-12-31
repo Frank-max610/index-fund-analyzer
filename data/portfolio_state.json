@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30 04:11:26",
-  "total_invested": 1050,
-  "total_shares": 1050.0,
+  "updated_at": "2026-12-31 04:22:28",
+  "total_invested": 1060,
+  "total_shares": 1060.0,
   "current_nav": 1.0,
-  "current_value": 1050.0,
+  "current_value": 1060.0,
   "unrealized_pnl": 0.0,
   "unrealized_pnl_pct": 0.0,
   "positions": [
     {
       "fund_code": "007466",
       "fund_name": "华泰柏瑞中证红利低波ETF联接A",
-      "total_shares": 1050.0,
-      "total_invested": 1050,
+      "total_shares": 1060.0,
+      "total_invested": 1060,
       "avg_cost": 1.0
     }
   ]
